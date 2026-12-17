@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Wisata Menoreh</title>
+  <meta name="description" content="Peta potensi wisata alam Girimulyo, Kalibawang, dan Samigaluh, Kulon Progo.">
+  <meta name="theme-color" content="#e9efe5">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gantari:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="assets/css/peta.css">
+</head>
+<body>
+  <section class="area" aria-label="Peta">
+    <div id="peta"></div>
+    <ul class="legenda kaca" id="legenda" aria-label="Saring menurut kategori"></ul>
+  </section>
+
+  <main class="kiri" id="kiri">
+    <header class="kaca">
+      <img src="assets/img/logo.svg" alt="" width="38" height="38">
+      <div>
+        <h1>Potensi Wisata Alam Kulon Progo Utara</h1>
+        <p>Girimulyo, Kalibawang, dan Samigaluh</p>
+      </div>
+      <button id="btnTentang" aria-label="Tentang data" title="Tentang data"><i class="bi bi-info-lg" aria-hidden="true"></i></button>
+      <button id="btnLipat" aria-label="Tutup panel" title="Tutup panel" aria-expanded="true" aria-controls="panel"><i class="bi bi-chevron-up" aria-hidden="true"></i></button>
+    </header>
+    <section class="panel kaca" id="panel" aria-label="Informasi">
+      <nav id="tab" aria-label="Pilihan informasi">
+        <button data-tab="destinasi" aria-pressed="true">Destinasi</button>
+        <button data-tab="masalah" aria-pressed="false">Perlu perhatian</button>
+        <button data-tab="rute" aria-pressed="false">Rute wisata</button>
+      </nav>
+      <div class="saring" id="saring">
+        <select id="kategori" aria-label="Kategori wisata"></select>
+        <select id="kapanewon" aria-label="Kapanewon"></select>
+        <input type="search" id="cari" placeholder="Cari nama destinasi atau kalurahan" aria-label="Cari nama destinasi atau kalurahan" autocomplete="off">
+      </div>
+      <div class="isi" id="isi"></div>
+    </section>
+  </main>
+
+  <dialog id="tentang" class="kaca"></dialog>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="data/potensi.js"></script>
+  <script src="assets/js/peta.js"></script>
+</body>
+</html>
